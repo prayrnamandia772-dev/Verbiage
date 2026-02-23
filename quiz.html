@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>verbiage | Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="brand" href="index.html">verbiage</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="course.html">Courses</a></li>
+          <li><a href="lesson.html">Lesson</a></li>
+          <li><a href="quiz.html" class="active">Quiz</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h1>Quick Quiz</h1>
+        <p>Answer all questions and check your score at the end.</p>
+      </section>
+
+      <section class="card">
+        <form id="quizForm">
+          <div id="quizContainer">
+            <!-- JavaScript injects questions here -->
+          </div>
+          <button type="submit" class="primary-btn">Submit Quiz</button>
+        </form>
+        <p id="quizResult" class="quiz-result"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
