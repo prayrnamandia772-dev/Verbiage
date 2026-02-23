@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>verbiage | Home</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Simple navigation used on every page -->
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="brand" href="index.html">verbiage</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="course.html">Courses</a></li>
+          <li><a href="lesson.html">Lesson</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero card">
+        <h1>Learn languages with confidence.</h1>
+        <p>
+          verbiage is a beginner-friendly language learning platform with short
+          lessons, vocabulary practice, and quick quizzes.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Choose your course</h2>
+        <div class="course-grid">
+          <!-- data-course helps JavaScript know which course the user picked -->
+          <a class="course-btn" data-course="English" href="course.html">English</a>
+          <a class="course-btn" data-course="Spanish" href="course.html">Spanish</a>
+          <a class="course-btn" data-course="French" href="course.html">French</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Your progress</h2>
+        <p id="progressText">You have not started yet.</p>
+      </section>
+    </main>
+
+    <footer class="container footer">Made for language learners ✨</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

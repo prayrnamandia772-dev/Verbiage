@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>verbiage | Lesson</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="brand" href="index.html">verbiage</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="course.html">Courses</a></li>
+          <li><a href="lesson.html" class="active">Lesson</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h1 id="lessonTitle">Lesson 1 Vocabulary</h1>
+        <p id="lessonCourse">Course: English</p>
+      </section>
+
+      <section class="card">
+        <h2>Words</h2>
+        <div id="vocabContainer" class="vocab-grid">
+          <!-- JavaScript fills this with vocabulary cards -->
+        </div>
+      </section>
+
+      <section class="card actions">
+        <button id="completeLessonBtn" class="primary-btn">Mark Lesson Complete</button>
+        <a id="nextLessonBtn" class="primary-btn" href="lesson.html">Next Lesson</a>
+        <a class="secondary-btn" href="quiz.html">Take Quiz</a>
+      </section>
+
+      <section class="card">
+        <h2>Progress</h2>
+        <p id="progressText">No lesson completed yet.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
